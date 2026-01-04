@@ -1,0 +1,242 @@
+{
+    "compressionlevel": -1,
+    "height": 20,
+    "infinite": false,
+    "layers": [
+        {
+            "name": "background",
+            "type": "tilelayer",
+            "visible": true,
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 20,
+            "data": []
+        },
+        {
+            "name": "ground",
+            "type": "tilelayer",
+            "visible": true,
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 20,
+            "data": []
+        },
+        {
+            "name": "platforms",
+            "type": "tilelayer",
+            "visible": true,
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 20,
+            "data": []
+        },
+        {
+            "name": "objects",
+            "type": "objectgroup",
+            "visible": true,
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "objects": [
+                {
+                    "id": 1,
+                    "name": "player_spawn",
+                    "type": "spawn",
+                    "x": 100,
+                    "y": 480,
+                    "width": 32,
+                    "height": 32,
+                    "properties": [
+                        { "name": "entity", "type": "string", "value": "player" }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "name": "enemy1",
+                    "type": "enemy",
+                    "x": 400,
+                    "y": 480,
+                    "width": 32,
+                    "height": 32,
+                    "properties": [
+                        { "name": "enemyType", "type": "string", "value": "walker" }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "name": "enemy2",
+                    "type": "enemy",
+                    "x": 700,
+                    "y": 480,
+                    "width": 32,
+                    "height": 32,
+                    "properties": [
+                        { "name": "enemyType", "type": "string", "value": "walker" }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "name": "enemy3",
+                    "type": "enemy",
+                    "x": 1200,
+                    "y": 480,
+                    "width": 32,
+                    "height": 32,
+                    "properties": [
+                        { "name": "enemyType", "type": "string", "value": "jumper" }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "name": "enemy4",
+                    "type": "enemy",
+                    "x": 1800,
+                    "y": 300,
+                    "width": 32,
+                    "height": 32,
+                    "properties": [
+                        { "name": "enemyType", "type": "string", "value": "flyer" }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "name": "coin1",
+                    "type": "coin",
+                    "x": 200,
+                    "y": 450,
+                    "width": 32,
+                    "height": 32
+                },
+                {
+                    "id": 11,
+                    "name": "coin2",
+                    "type": "coin",
+                    "x": 250,
+                    "y": 450,
+                    "width": 32,
+                    "height": 32
+                },
+                {
+                    "id": 12,
+                    "name": "coin3",
+                    "type": "coin",
+                    "x": 500,
+                    "y": 350,
+                    "width": 32,
+                    "height": 32
+                },
+                {
+                    "id": 13,
+                    "name": "coin4",
+                    "type": "coin",
+                    "x": 550,
+                    "y": 350,
+                    "width": 32,
+                    "height": 32
+                },
+                {
+                    "id": 14,
+                    "name": "coin5",
+                    "type": "coin",
+                    "x": 900,
+                    "y": 300,
+                    "width": 32,
+                    "height": 32
+                },
+                {
+                    "id": 15,
+                    "name": "coin6",
+                    "type": "coin",
+                    "x": 950,
+                    "y": 300,
+                    "width": 32,
+                    "height": 32
+                },
+                {
+                    "id": 16,
+                    "name": "coin7",
+                    "type": "coin",
+                    "x": 1000,
+                    "y": 300,
+                    "width": 32,
+                    "height": 32
+                },
+                {
+                    "id": 20,
+                    "name": "question_block1",
+                    "type": "question_block",
+                    "x": 350,
+                    "y": 350,
+                    "width": 32,
+                    "height": 32,
+                    "properties": [
+                        { "name": "item", "type": "string", "value": "coin" }
+                    ]
+                },
+                {
+                    "id": 21,
+                    "name": "question_block2",
+                    "type": "question_block",
+                    "x": 700,
+                    "y": 320,
+                    "width": 32,
+                    "height": 32,
+                    "properties": [
+                        { "name": "item", "type": "string", "value": "mushroom" }
+                    ]
+                },
+                {
+                    "id": 22,
+                    "name": "question_block3",
+                    "type": "question_block",
+                    "x": 1500,
+                    "y": 280,
+                    "width": 32,
+                    "height": 32,
+                    "properties": [
+                        { "name": "item", "type": "string", "value": "star" }
+                    ]
+                },
+                {
+                    "id": 30,
+                    "name": "checkpoint1",
+                    "type": "checkpoint",
+                    "x": 1000,
+                    "y": 480,
+                    "width": 32,
+                    "height": 64
+                },
+                {
+                    "id": 40,
+                    "name": "goal",
+                    "type": "goal",
+                    "x": 2900,
+                    "y": 320,
+                    "width": 64,
+                    "height": 200
+                }
+            ]
+        }
+    ],
+    "nextlayerid": 5,
+    "nextobjectid": 50,
+    "orientation": "orthogonal",
+    "renderorder": "right-down",
+    "tileheight": 32,
+    "tilesets": [
+        {
+            "firstgid": 1,
+            "source": "tileset.json"
+        }
+    ],
+    "tilewidth": 32,
+    "type": "map",
+    "version": "1.10",
+    "width": 100
+}
